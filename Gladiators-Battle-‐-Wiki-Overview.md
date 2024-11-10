@@ -1,6 +1,7 @@
 Welcome to the official Gladiators Battle Wiki – your ultimate guide to mastering the arena in Ancient Rome. Gladiators Battle is a premium, browser-based strategy game that combines tactical card gameplay, immersive mini-games, and rich historical lore. This Wiki offers comprehensive insights, from detailed gameplay mechanics and gladiator lore to advanced strategies and exclusive features, allowing players to dive deep into every aspect of the game and unlock their full potential in the world of gladiators.
 
 Table of Contents
+
 [About Gladiators Battle](https://github.com/HanGPIErr/Gladiators-Battle-Documentation/wiki/Gladiators-Battle-%E2%80%90-Wiki-Overview/_edit#about-gladiators-battle) – Learn the vision and core elements that make this game a unique Roman strategy experience.
 
 [Gameplay Mechanics](https://github.com/HanGPIErr/Gladiators-Battle-Documentation/wiki/Gladiators-Battle-%E2%80%90-Wiki-Overview/_edit#gameplay-mechanics) – Understand the strategic combat, card interactions, and tactics to dominate the arena.
